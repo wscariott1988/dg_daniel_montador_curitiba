@@ -1,6 +1,6 @@
 # DG Montador — Landing Page
 
-Landing page estática de Diego Gilberto / DG Montador para montagem, desmontagem, manutenção de móveis e marcenaria em Curitiba, São José dos Pinhais e Pinhais.
+Landing page estática de Daniel Gilberto / DG Montador para montagem, desmontagem, manutenção de móveis e marcenaria em Curitiba, São José dos Pinhais e Pinhais.
 
 ## Stack
 
@@ -99,14 +99,14 @@ Antes de publicar ou após cada deploy:
 - Validar o JSON-LD no Rich Results Test.
 - Validar Open Graph no Facebook Sharing Debugger e clicar em **Scrape Again** após alterar título, descrição ou imagem.
 - Colar a URL no WhatsApp e no Facebook para conferir título, descrição e imagem do preview.
-- Se o preview estiver desatualizado por cache, compartilhe a URL com `?v=2` uma vez para forçar uma nova leitura.
+- Se o preview estiver desatualizado por cache, compartilhe a URL com `?v=3` uma vez para forçar uma nova leitura.
 - Testar 320 px, 390 px, 768 px, 1024 px e 1440 px.
 - Testar navegação por teclado no carrossel de avaliações.
 - Conferir no Search Console se `sitemap.xml` foi indexado.
 
 ## Observações
 
-- O repositório se chama `dg_daniel_montador_curitiba`, mas a identidade confirmada da página é **Diego Gilberto / DG Montador**.
+- O repositório se chama `dg_daniel_montador_curitiba` e a identidade da página é **Daniel Gilberto / DG Montador**.
 - Os arquivos originais `Hero.webp`, `logo.png`, `cozinha.webp`, `painel.webp` e `roupeiro.webp` foram mantidos no repositório como fontes, mas são excluídos do deploy por `.vercelignore`.
 - O header usa o SVG inline do logotipo. O PNG original não é carregado na página.
 - As imagens servidas em produção estão apenas em `assets/`.
