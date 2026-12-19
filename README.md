@@ -99,6 +99,7 @@ Antes de publicar ou após cada deploy:
 - Validar o JSON-LD no Rich Results Test.
 - Validar Open Graph no Facebook Sharing Debugger e clicar em **Scrape Again** após alterar título, descrição ou imagem.
 - Colar a URL no WhatsApp e no Facebook para conferir título, descrição e imagem do preview.
+- Se o preview estiver desatualizado por cache, compartilhe a URL com `?v=2` uma vez para forçar uma nova leitura.
 - Testar 320 px, 390 px, 768 px, 1024 px e 1440 px.
 - Testar navegação por teclado no carrossel de avaliações.
 - Conferir no Search Console se `sitemap.xml` foi indexado.
