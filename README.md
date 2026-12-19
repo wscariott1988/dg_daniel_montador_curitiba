@@ -55,17 +55,18 @@ vercel --prod
 
 ## Domínio e URLs canônicas
 
-O `index.html`, o `sitemap.xml` e o `robots.txt` já usam `https://dgmontador.grupows.com/`.
+A URL canônica de SEO é `https://dgmontador.grupows.com/`.
 
-Se o domínio mudar, atualize nestes locais:
+Enquanto o DNS desse domínio não estiver apontando para a Vercel, os metadados sociais (`og:url`, `og:image`, `og:image:secure_url`, `twitter:image` e `image` do JSON-LD) usam a URL pública `https://dg-montador-curitiba.vercel.app/` para que o preview funcione no WhatsApp e no Facebook.
 
-- `link rel="canonical"`
+Quando o domínio próprio estiver ativo, atualize no `index.html`:
+
 - `og:url`
-- `og:image`
+- `og:image` e `og:image:secure_url`
 - `twitter:image`
-- bloco JSON-LD (`@id`, `url` e `image`)
-- `sitemap.xml`
-- `robots.txt`
+- `image` do bloco JSON-LD
+
+Atualize também `sitemap.xml` e `robots.txt` se o domínio final mudar.
 
 ## WhatsApp
 
@@ -96,7 +97,8 @@ Antes de publicar ou após cada deploy:
 - Rodar Lighthouse mobile e desktop.
 - Rodar PageSpeed Insights com a URL de produção.
 - Validar o JSON-LD no Rich Results Test.
-- Validar Open Graph no Facebook Sharing Debugger.
+- Validar Open Graph no Facebook Sharing Debugger e clicar em **Scrape Again** após alterar título, descrição ou imagem.
+- Colar a URL no WhatsApp e no Facebook para conferir título, descrição e imagem do preview.
 - Testar 320 px, 390 px, 768 px, 1024 px e 1440 px.
 - Testar navegação por teclado no carrossel de avaliações.
 - Conferir no Search Console se `sitemap.xml` foi indexado.
