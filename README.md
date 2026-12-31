@@ -78,13 +78,15 @@ Para trocar o número, atualize todos os links `wa.me` e também o `tel:+5541995
 
 ## Tracking e LGPD
 
-GA4 e Meta Pixel não foram injetados porque os IDs não foram fornecidos.
+Google Tag Manager ativo com o container `GTM-WDLNM8LL` (script no `<head>` e `<noscript>` logo após `<body>`).
+
+GA4 e Meta Pixel não foram injetados diretamente na página; devem ser configurados como tags dentro do container do GTM.
 
 O JavaScript já possui um hook pronto:
 
 - dispara o evento customizado `dg:whatsapp-click` com `detail.origem`;
-- chama `gtag('event', 'generate_lead', ...)` se `window.gtag` existir;
-- chama `fbq('track', 'Lead', ...)` se `window.fbq` existir.
+- chama `gtag('event', 'generate_lead', ...)` se `window.gtag` existir (inativo enquanto não houver tag GA4/Google configurada no GTM);
+- chama `fbq('track', 'Lead', ...)` se `window.fbq` existir (inativo enquanto o Meta Pixel não for configurado no GTM).
 
 Antes de adicionar os pixels, implemente Consent Mode v2, banner de cookies e política de privacidade para atender a LGPD.
 
